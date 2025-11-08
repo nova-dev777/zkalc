@@ -32,7 +32,7 @@
     "react-katex": "latest"
   },
   "devDependencies": {
-    "eslint-plugin-unused-imports": "^3.0.0",
+    "eslint-plugin-unused-imports": "^4.3.0",
     "typescript": "5.1.6",
     "vitest": "^3.1.2"
   }
